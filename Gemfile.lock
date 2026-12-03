@@ -1,3 +1,18 @@
+GIT
+  remote: https://github.com/teamcapybara/capybara.git
+  revision: 0a1a87bbcee0b1380e3aa547cabc062e35946fdb
+  ref: 0a1a87bbcee0b1380e3aa547cabc062e35946fdb
+  specs:
+    capybara (3.40.0)
+      addressable
+      matrix
+      mini_mime (>= 0.1.3)
+      nokogiri (~> 1.11)
+      rack (>= 1.6.0)
+      rack-test (>= 0.6.3)
+      regexp_parser (>= 1.5, < 3.0)
+      xpath (~> 3.2)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -88,15 +103,6 @@ GEM
     brakeman (8.1.1)
       racc
     builder (3.3.0)
-    capybara (3.40.0)
-      addressable
-      matrix
-      mini_mime (>= 0.1.3)
-      nokogiri (~> 1.11)
-      rack (>= 1.6.0)
-      rack-test (>= 0.6.3)
-      regexp_parser (>= 1.5, < 3.0)
-      xpath (~> 3.2)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.2)
     crass (1.0.8)
@@ -384,7 +390,7 @@ DEPENDENCIES
   bcrypt (~> 3.1.7)
   bootsnap
   brakeman (~> 8.1.0)
-  capybara
+  capybara!
   debug
   importmap-rails
   jbuilder
